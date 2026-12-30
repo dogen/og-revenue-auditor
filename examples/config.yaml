@@ -1,0 +1,19 @@
+operator:
+  operator_id: demo-op
+  statement_patterns: ["*statement*.pdf", "*check*.pdf"]
+  ownership_patterns: ["*ownership*.pdf"]
+  jib_patterns: ["*jib*.pdf"]
+  afe_patterns: ["*afe*.pdf"]
+  column_map: {}
+
+ndic:
+  enabled: true
+  file_pattern: "*ndic*.csv"
+
+reconciliation:
+  tolerance: 1.0
+  expected_quarterly_delta_pct: 0.2
+
+copas_rules:
+  - copas_6
+  - copas_21
